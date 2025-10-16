@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Array Methods Example</title>
+</head>
+<body>
+  <h2>Push(), Pop(), Shift(), Unshift()  in Array</h2>
+  <p id="output"></p>
+
+  <script>
+    
+    let fruits = ["Apple", "Banana", "Mango"];
+    let result = "Original Array: " + fruits + "<br>";
+
+    fruits.push("Orange");
+    result += "After push('Orange'): " + fruits + "<br>";
+
+  
+    fruits.pop();
+    result += "After pop(): " + fruits + "<br>";
+
+    fruits.unshift("Grapes");
+    result += "After unshift('Grapes'): " + fruits + "<br>";
+
+    fruits.shift();
+    result += "After shift(): " + fruits + "<br><br>";
+
+  
+    result += "Printing all elements using for loop:<br>";
+    for (let i = 0; i < fruits.length; i++) {
+      result += fruits[i] + "<br>";
+    }
+
+    document.getElementById("output").innerHTML = result;
+  </script>
+</body>
+</html>
